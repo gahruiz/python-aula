@@ -1,0 +1,20 @@
+print("=========================")
+print("TICKET DE ATENDIMENTO")
+print("=========================")
+
+print("ID: 2026-0812")
+print("Solicitante: Generation Brasil")
+print("Categoria: Acesso / Login")
+print("Prioridade: Alta")
+print("Status: Aberto")
+
+print("------------------------")
+print("Descricao:")
+print("Nao consigo acessar o sistema.")
+print('Aparece "senha invalida" mesmo com a senha correta')
+
+print("------------------------")
+print("Proximos passos")
+print("- Validar usuario no cadastro")
+print("- Redefinir senha e testa login")
+print("- Registrar solucao no ticket")
